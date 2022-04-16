@@ -401,19 +401,20 @@ section:nth-child(even){
     padding: 1rem 0;
 }
 
-.footer .box-container .box a{
+.footer .box-container .box .link{
     display: block;
     font-size: 1.5rem;
     color:var(--light-color);
     padding: 1rem 0;
+    cursor: pointer;
 }
 
-.footer .box-container .box a i{
+.footer .box-container .box .link i{
     padding-right: .5rem;
     color:var(--green);
 }
 
-.footer .box-container .box a:hover i{
+.footer .box-container .box .link:hover i{
     padding-right:2rem;
 }
 
@@ -499,7 +500,7 @@ section:nth-child(even){
 
 }
 
-AUTH PAGE STYLING
+/* AUTH PAGE STYLING */
 
 .main-container {
   position: relative;
@@ -627,24 +628,6 @@ form.sign-in-form {
   color: #FFF;
 }
 
-/* .btn {
-  width: 150px;
-  background-color: #88144e;
-  border: none;
-  outline: none;
-  height: 49px;
-  border-radius: 49px;
-  color: #fff;
-  text-transform: uppercase;
-  font-weight: 600;
-  margin: 10px 0;
-  cursor: pointer;
-  transition: 0.5s;
-}
-
-.btn:hover {
-  background-color: #e9308c;
-} */
 .panels-container {
   position: absolute;
   height: 100%;

@@ -1,4 +1,5 @@
-import React from 'react'
+import React from 'react';
+import Link from 'next/link';
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -17,36 +18,114 @@ const Footer = () => {
 
                 <div className="box">
                     <h3>quick links</h3>
-                    <a href=""> <i className="fas fa-chevron-right"></i> Home </a>
-                    <a href="/about"> <i className="fas fa-chevron-right"></i> About </a>
-                    <a href="/funds"> <i className="fas fa-chevron-right"></i> Funds </a>
-                    <a href="/hospitalAuth"> <i className="fas fa-chevron-right"></i> Hospital Login </a>
-
+                    <Link href="/" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Home
+                        </div>
+                    </Link>
+                    <Link href="/about" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            About
+                        </div>
+                    </Link>
+                    <Link href="/funds" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Funds
+                        </div>
+                    </Link>
+                    <Link href="/hospitalAuth" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Hospital Login
+                        </div>
+                    </Link>
                 </div>
 
                 <div className="box">
                     <h3>our services</h3>
-                    <a href="/hospitals"> <i className="fas fa-chevron-right"></i> Hospital Resources </a>
-                    <a href="/resources"> <i className="fas fa-chevron-right"></i> Medicines </a>
-                    <a href="#"> <i className="fas fa-chevron-right"></i> Doctor Consultation </a>
-                    <a href="/funds"> <i className="fas fa-chevron-right"></i> Fund Raising </a>
-                    <a href="/funds"> <i className="fas fa-chevron-right"></i> Get Funds </a>
+                    <Link href="/hospitals" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Hospital Resources
+                        </div>
+                    </Link>
+                    <Link href="/resources" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Medicines
+                        </div>
+                    </Link>
+                    <Link href="/funds" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Fund Raising
+                        </div>
+                    </Link>
+                    <Link href="/funds" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Get Funds
+                        </div>
+                    </Link>
                 </div>
 
                 <div className="box">
                     <h3>contact info</h3>
-                    <a href="#"> <i className="fas fa-phone"></i> +123-456-789 </a>
-                    <a href="#"> <i className="fas fa-phone"></i> +111-222-333 </a>
-                    <a href="#"> <i className="fas fa-envelope"></i> abc@gmail.com </a>
-                    <a href="#"> <i className="fas fa-envelope"></i> xyz@gmail.com </a>
-                    <a href="#"> <i className="fas fa-map-marker-alt"></i> kolkata, india - 700008 </a>
+                    <Link href="tel:+123-456-789" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            +123-456-789
+                        </div>
+                    </Link>
+                    <Link href="tel:+111-222-333" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            +111-222-333
+                        </div>
+                    </Link>
+                    <Link href="mailto:theritiktiwari@gmail.com" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            theritiktiwari@gmail.com
+                        </div>
+                    </Link>
+                    <Link href="mailto:theritiktiwari@gmail.com" passHref>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            neelguy@gmail.com
+                        </div>
+                    </Link>
                 </div>
 
                 <div className="box">
                     <h3>follow us</h3>
-                    <a href="#"> <i className="fab fa-linkedin"></i> LinkedIn </a>
-                    <a href="#"> <i className="fab fa-twitter"></i> Twitter </a>
-                    <a href="#"> <i className="fab fa-instagram"></i> Instagram </a>
+                    <a href="https://linkedin.com/" passHref target="_blank" rel='noreferrer'>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            LinkedIn (NeelGuy)
+                        </div>
+                    </a>
+                    <a href="#" passHref target="_blank" rel='noreferrer'>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Instagram (NeelGuy)
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/theritiktiwari" passHref target="_blank" rel='noreferrer'>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            LinkedIn (Ritik Tiwari)
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/theritiktiwari" passHref target="_blank" rel='noreferrer'>
+                        <div className='link'>
+                            <i className="fas fa-chevron-right"></i> 
+                            Instagram (Ritik Tiwari)
+                        </div>
+                    </a>
                 </div>
 
             </div>

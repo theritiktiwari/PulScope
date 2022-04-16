@@ -1,6 +1,6 @@
 import admin from 'firebase-admin';
 import nc from "next-connect";
-import access_token from "../../../src/middleware/access_token";
+import access_token from "../../../../src/middleware/access_token";
 
 const db = admin.firestore();
 
