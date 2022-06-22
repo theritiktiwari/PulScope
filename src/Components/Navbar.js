@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import React, { useEffect } from 'react'
 
-const Navbar = (props) => {
+const Navbar = ({ name, user, logout }) => {
 
     useEffect(() => {
         let menu = document.querySelector('#menu-btn');
@@ -18,23 +18,17 @@ const Navbar = (props) => {
         }
     }, []);
 
-
-
-    const logout = () => {
-        localStorage.removeItem('auth-token');
-        window.location.href = '/';
-    }
     return (
         <header className="header">
-            <a href="#" className="logo"> <i className="fas fa-heartbeat"></i> PulScope <i className="fas fa-stethoscope"></i></a>
+            <a href="#" className="logo"> <i className="fas fa-heartbeat"></i> {name} <i className="fas fa-stethoscope"></i></a>
             <nav className="navbar">
                 <Link href="/">Home</Link>
                 <Link href="/about">About</Link>
-                <Link href="/hospitals">Locate Hospital</Link>
+                <Link href="/consult">Doctor</Link>
+                <Link href="/resources">Resources</Link>
+                <Link href="/medicines">Medicines</Link>
                 <Link href="/funds">Funds</Link>
-                <Link href="/resources">Find Resources</Link>
-                {!props.user && <Link href="/auth">Login</Link>}
-                {props.user && <button className='logout' onClick={logout}>Logout</button>}
+                {user ? <button className='logout' onClick={logout}>Logout</button> : <Link href="/auth">Login</Link>}
             </nav>
             <div id="menu-btn" className="fas fa-bars"></div>
         </header>
