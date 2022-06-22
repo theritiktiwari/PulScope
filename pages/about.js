@@ -1,21 +1,16 @@
 import React from 'react'
 import Head from "next/head";
 import Image from "next/image";
-
-import Navbar from "../src/Components/Navbar";
 import Footer from "../src/Components/Footer";
 
 import about_image from "../src/Images/about.svg";
 
-const About = () => {
+const About = (props) => {
     return (
         <>
             <Head>
-                <title>About | PulScope</title>
+                <title>About | {props.name}</title>
             </Head>
-
-            <Navbar />
-
             <section className="about" style={{ padding: "10rem" }}>
                 <h1 className="heading">ABOUT <span>US</span></h1>
                 <div className="row">
