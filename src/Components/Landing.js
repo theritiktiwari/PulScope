@@ -72,7 +72,7 @@ const Landing = () => {
                         <h3>We provide you the fastest treatment</h3>
                         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure ducimus, quod ex cupiditate ullam in assumenda maiores et culpa odit tempora ipsam qui, quisquam quis facere iste fuga, minus nesciunt.</p>
                         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus vero ipsam laborum porro voluptates voluptatibus a nihil temporibus deserunt vel?</p>
-                        <Link href="/about" passHref>
+                        <Link href="/about">
                             <div className='btn'>
                                 Know More 
                                 <span className="fas fa-chevron-right"></span>
@@ -120,9 +120,9 @@ const Landing = () => {
 
                     <div className="box">
                         <i className="fas fa-procedures"></i>
-                        <h3>hospital resources</h3>
+                        <h3>Resources</h3>
                         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad, omnis.</p>
-                        <Link href="/hospitals" passHref>
+                        <Link href="/resources">
                             <div className="btn">
                                 Learn More 
                                 <span className="fas fa-chevron-right"></span>
@@ -134,7 +134,7 @@ const Landing = () => {
                         <i className="fas fa-pills"></i>
                         <h3>medicines</h3>
                         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad, omnis.</p>
-                        <Link href="/resources" passHref>
+                        <Link href="/medicines">
                             <div className="btn">
                                 Learn More 
                                 <span className="fas fa-chevron-right"></span>
@@ -146,7 +146,7 @@ const Landing = () => {
                         <i className="fas fa-user-md"></i>
                         <h3>expert doctors</h3>
                         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad, omnis.</p>
-                        <Link href="/hospitals" passHref>
+                        <Link href="/consult">
                             <div className="btn">
                                 Learn More 
                                 <span className="fas fa-chevron-right"></span>
@@ -158,7 +158,7 @@ const Landing = () => {
                         <i className="fas fa-wallet"></i>
                         <h3>Financial Help</h3>
                         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad, omnis.</p>
-                        <Link href="/funds" passHref>
+                        <Link href="/funds">
                             <div className="btn">
                                 Learn More 
                                 <span className="fas fa-chevron-right"></span>

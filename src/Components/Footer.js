@@ -18,25 +18,25 @@ const Footer = () => {
 
                 <div className="box">
                     <h3>quick links</h3>
-                    <Link href="/" passHref>
+                    <Link href="/">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Home
                         </div>
                     </Link>
-                    <Link href="/about" passHref>
+                    <Link href="/about">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             About
                         </div>
                     </Link>
-                    <Link href="/funds" passHref>
+                    <Link href="/funds">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
-                            Funds
+                            Raise Funds
                         </div>
                     </Link>
-                    <Link href="/hospitalAuth" passHref>
+                    <Link href="/hospitalAuth">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Hospital Login
@@ -46,25 +46,25 @@ const Footer = () => {
 
                 <div className="box">
                     <h3>our services</h3>
-                    <Link href="/hospitals" passHref>
+                    <Link href="/resources">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
-                            Hospital Resources
+                            Resources
                         </div>
                     </Link>
-                    <Link href="/resources" passHref>
+                    <Link href="/medicines">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Medicines
                         </div>
                     </Link>
-                    <Link href="/funds" passHref>
+                    <Link href="/consult">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
-                            Fund Raising
+                            Get Consultation
                         </div>
                     </Link>
-                    <Link href="/funds" passHref>
+                    <Link href="/funds">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Get Funds
@@ -74,25 +74,25 @@ const Footer = () => {
 
                 <div className="box">
                     <h3>contact info</h3>
-                    <Link href="tel:+123-456-789" passHref>
+                    <Link href="tel:+123-456-789">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             +123-456-789
                         </div>
                     </Link>
-                    <Link href="tel:+111-222-333" passHref>
+                    <Link href="tel:+111-222-333">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             +111-222-333
                         </div>
                     </Link>
-                    <Link href="mailto:theritiktiwari@gmail.com" passHref>
+                    <Link href="mailto:theritiktiwari@gmail.com">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             theritiktiwari@gmail.com
                         </div>
                     </Link>
-                    <Link href="mailto:theritiktiwari@gmail.com" passHref>
+                    <Link href="mailto:theritiktiwari@gmail.com">
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             neelguy@gmail.com
@@ -102,25 +102,25 @@ const Footer = () => {
 
                 <div className="box">
                     <h3>follow us</h3>
-                    <a href="https://linkedin.com/" passHref target="_blank" rel='noreferrer'>
+                    <a href="https://linkedin.com/in/abhraneel-dey-84b5b4200" target="_blank" rel='noreferrer'>
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             LinkedIn (NeelGuy)
                         </div>
                     </a>
-                    <a href="#" passHref target="_blank" rel='noreferrer'>
+                    <a href="https://instagram.com/" target="_blank" rel='noreferrer'>
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Instagram (NeelGuy)
                         </div>
                     </a>
-                    <a href="https://linkedin.com/in/theritiktiwari" passHref target="_blank" rel='noreferrer'>
+                    <a href="https://linkedin.com/in/theritiktiwari" target="_blank" rel='noreferrer'>
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             LinkedIn (Ritik Tiwari)
                         </div>
                     </a>
-                    <a href="https://instagram.com/theritiktiwari" passHref target="_blank" rel='noreferrer'>
+                    <a href="https://instagram.com/theritiktiwari" target="_blank" rel='noreferrer'>
                         <div className='link'>
                             <i className="fas fa-chevron-right"></i> 
                             Instagram (Ritik Tiwari)
