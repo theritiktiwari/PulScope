@@ -6,11 +6,11 @@ import Image from "next/image";
 import login_image from "../src/Images/login.svg";
 import signup_image from "../src/Images/signup.svg";
 
-const Auth = () => {
+const Auth = ({ router, user }) => {
     useEffect(() => {
         const sign_in_btn = document.querySelector("#sign-in-btn");
         const sign_up_btn = document.querySelector("#sign-up-btn");
-        const container = document.querySelector(".main-container");
+        const container = document.querySelector(".auth-container");
 
         sign_up_btn.addEventListener("click", () => {
             container.classList.add("sign-up-mode");
@@ -20,9 +20,10 @@ const Auth = () => {
             container.classList.remove("sign-up-mode");
         });
 
+        (user || localStorage.getItem("auth-token")) && router.push("/");
     }, []);
 
-    const login = async (e) => {
+    const login_auth = async (e) => {
         e.preventDefault();
         const email = e.target.email.value;
         const password = e.target.password.value;
@@ -54,7 +55,7 @@ const Auth = () => {
         e.target.password.value = "";
     }
 
-    const signup = async (e) => {
+    const signup_auth = async (e) => {
         e.preventDefault();
         const username = e.target.username.value;
         const email = e.target.email.value;
@@ -92,10 +93,10 @@ const Auth = () => {
                 <title>Auth | PulScope</title>
             </Head>
 
-            <div className="main-container">
+            <div className="auth-container">
                 <div className="forms-container">
                     <div className="signin-signup">
-                        <form className="sign-in-form" onSubmit={login}>
+                        <form className="sign-in-form" onSubmit={login_auth}>
                             <h2 className="title">Sign in</h2>
                             <div className="input-field">
                                 <i className="fas fa-user"></i>
@@ -109,7 +110,7 @@ const Auth = () => {
                         </form>
 
 
-                        <form className="sign-up-form" onSubmit={signup}>
+                        <form className="sign-up-form" onSubmit={signup_auth}>
                             <h2 className="title">Sign up</h2>
                             <div className="input-field">
                                 <i className="fas fa-user"></i>
