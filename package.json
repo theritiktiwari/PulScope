@@ -16,7 +16,7 @@
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "dotenv": "^16.0.0",
-    "firebase-admin": "^10.0.2",
+    "firebase-admin": "^14.0.0",
     "jsonwebtoken": "^8.5.1",
     "next": "12.1.0",
     "next-connect": "^0.12.2",
